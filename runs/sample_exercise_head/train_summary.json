@@ -1,0 +1,462 @@
+{
+  "output_dir": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sample_exercise_head",
+  "base_model_kind": "sttr",
+  "base_checkpoint": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr/best_model.pt",
+  "target_classes": [
+    "프런트스쿼트",
+    "오버헤드스쿼트",
+    "숄더프레스",
+    "푸쉬프레스",
+    "저크프레스",
+    "스모데드리프트하이풀"
+  ],
+  "best_score": 0.9704243308215951,
+  "best_record": {
+    "epoch": 2,
+    "train": {
+      "loss": 0.29530054330825806,
+      "accuracy": 0.9981481481481481,
+      "macro_f1": 0.9981558286527602,
+      "target_mean_accuracy": 0.9972350183396846,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "에어스쿼트",
+          "correct": 361,
+          "total": 361,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 1,
+          "exercise": "프런트스쿼트",
+          "correct": 357,
+          "total": 357,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 2,
+          "exercise": "오버헤드스쿼트",
+          "correct": 354,
+          "total": 354,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 3,
+          "exercise": "숄더프레스",
+          "correct": 365,
+          "total": 365,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 4,
+          "exercise": "푸쉬프레스",
+          "correct": 359,
+          "total": 361,
+          "accuracy": 0.9944598337950139
+        },
+        {
+          "class_index": 5,
+          "exercise": "저크프레스",
+          "correct": 358,
+          "total": 362,
+          "accuracy": 0.988950276243094
+        },
+        {
+          "class_index": 6,
+          "exercise": "데드리프트",
+          "correct": 369,
+          "total": 369,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 7,
+          "exercise": "스모데드리프트하이풀",
+          "correct": 364,
+          "total": 364,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 8,
+          "exercise": "메디신볼클린",
+          "correct": 347,
+          "total": 347,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "calibration": {
+      "loss": 0.3456133306026459,
+      "accuracy": 0.9852216748768473,
+      "macro_f1": 0.9830210589084518,
+      "target_mean_accuracy": 0.9745614035087719,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "에어스쿼트",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 1,
+          "exercise": "프런트스쿼트",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 2,
+          "exercise": "오버헤드스쿼트",
+          "correct": 25,
+          "total": 25,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 3,
+          "exercise": "숄더프레스",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 4,
+          "exercise": "푸쉬프레스",
+          "correct": 18,
+          "total": 19,
+          "accuracy": 0.9473684210526315
+        },
+        {
+          "class_index": 5,
+          "exercise": "저크프레스",
+          "correct": 18,
+          "total": 20,
+          "accuracy": 0.9
+        },
+        {
+          "class_index": 6,
+          "exercise": "데드리프트",
+          "correct": 27,
+          "total": 27,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 7,
+          "exercise": "스모데드리프트하이풀",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 8,
+          "exercise": "메디신볼클린",
+          "correct": 28,
+          "total": 28,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "holdout": {
+      "loss": 0.3130628764629364,
+      "accuracy": 0.995049504950495,
+      "macro_f1": 0.9942869698967259,
+      "target_mean_accuracy": 0.9912280701754387,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "에어스쿼트",
+          "correct": 22,
+          "total": 22,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 1,
+          "exercise": "프런트스쿼트",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 2,
+          "exercise": "오버헤드스쿼트",
+          "correct": 24,
+          "total": 24,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 3,
+          "exercise": "숄더프레스",
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 4,
+          "exercise": "푸쉬프레스",
+          "correct": 18,
+          "total": 19,
+          "accuracy": 0.9473684210526315
+        },
+        {
+          "class_index": 5,
+          "exercise": "저크프레스",
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 6,
+          "exercise": "데드리프트",
+          "correct": 26,
+          "total": 26,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 7,
+          "exercise": "스모데드리프트하이풀",
+          "correct": 22,
+          "total": 22,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 8,
+          "exercise": "메디신볼클린",
+          "correct": 28,
+          "total": 28,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "score": 0.9704243308215951,
+    "lr": 0.001
+  },
+  "last_record": {
+    "epoch": 24,
+    "train": {
+      "loss": 0.2827132046222687,
+      "accuracy": 0.9993827160493827,
+      "macro_f1": 0.9993852762175867,
+      "target_mean_accuracy": 0.9990779143263802,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "에어스쿼트",
+          "correct": 361,
+          "total": 361,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 1,
+          "exercise": "프런트스쿼트",
+          "correct": 357,
+          "total": 357,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 2,
+          "exercise": "오버헤드스쿼트",
+          "correct": 354,
+          "total": 354,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 3,
+          "exercise": "숄더프레스",
+          "correct": 365,
+          "total": 365,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 4,
+          "exercise": "푸쉬프레스",
+          "correct": 360,
+          "total": 361,
+          "accuracy": 0.997229916897507
+        },
+        {
+          "class_index": 5,
+          "exercise": "저크프레스",
+          "correct": 361,
+          "total": 362,
+          "accuracy": 0.9972375690607734
+        },
+        {
+          "class_index": 6,
+          "exercise": "데드리프트",
+          "correct": 369,
+          "total": 369,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 7,
+          "exercise": "스모데드리프트하이풀",
+          "correct": 364,
+          "total": 364,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 8,
+          "exercise": "메디신볼클린",
+          "correct": 347,
+          "total": 347,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "calibration": {
+      "loss": 0.3500532805919647,
+      "accuracy": 0.9802955665024631,
+      "macro_f1": 0.9772959005517146,
+      "target_mean_accuracy": 0.9657894736842105,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "에어스쿼트",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 1,
+          "exercise": "프런트스쿼트",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 2,
+          "exercise": "오버헤드스쿼트",
+          "correct": 25,
+          "total": 25,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 3,
+          "exercise": "숄더프레스",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 4,
+          "exercise": "푸쉬프레스",
+          "correct": 17,
+          "total": 19,
+          "accuracy": 0.8947368421052632
+        },
+        {
+          "class_index": 5,
+          "exercise": "저크프레스",
+          "correct": 18,
+          "total": 20,
+          "accuracy": 0.9
+        },
+        {
+          "class_index": 6,
+          "exercise": "데드리프트",
+          "correct": 27,
+          "total": 27,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 7,
+          "exercise": "스모데드리프트하이풀",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 8,
+          "exercise": "메디신볼클린",
+          "correct": 28,
+          "total": 28,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "holdout": {
+      "loss": 0.31985458731651306,
+      "accuracy": 0.9851485148514851,
+      "macro_f1": 0.9827242524916944,
+      "target_mean_accuracy": 0.9736842105263158,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "에어스쿼트",
+          "correct": 22,
+          "total": 22,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 1,
+          "exercise": "프런트스쿼트",
+          "correct": 21,
+          "total": 21,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 2,
+          "exercise": "오버헤드스쿼트",
+          "correct": 24,
+          "total": 24,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 3,
+          "exercise": "숄더프레스",
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 4,
+          "exercise": "푸쉬프레스",
+          "correct": 16,
+          "total": 19,
+          "accuracy": 0.8421052631578947
+        },
+        {
+          "class_index": 5,
+          "exercise": "저크프레스",
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 6,
+          "exercise": "데드리프트",
+          "correct": 26,
+          "total": 26,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 7,
+          "exercise": "스모데드리프트하이풀",
+          "correct": 22,
+          "total": 22,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 8,
+          "exercise": "메디신볼클린",
+          "correct": 28,
+          "total": 28,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "score": 0.9591288289450973,
+    "lr": 0.000125
+  },
+  "split": {
+    "train_samples": 3240,
+    "calibration_samples": 203,
+    "holdout_samples": 202,
+    "holdout_ratio": 0.5,
+    "stratified_by": "exercise_class"
+  },
+  "interpretation": {
+    "goal": "약한 운동군을 sample/history-level로 재판정해 웹캠 운동 종류 안정성을 높임",
+    "overfitting_control": "calibration으로 early stopping, holdout은 선택에 사용하지 않는 stricter check",
+    "caution": "공식 AI Hub split은 actor overlap이 있으므로 완전 actor-disjoint test는 아님"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "checkpoint": "runs\\sttr_smoke\\best_model.pt",
+  "model_kind": "sttr",
+  "device": "cpu",
+  "metrics": {
+    "loss": 5.817765235900879,
+    "exercise_acc": 1.0,
+    "phase_acc": 0.1875,
+    "error_acc": 0.0,
+    "error_macro_f1": 0.0,
+    "batches": 2.0
+  }
+}

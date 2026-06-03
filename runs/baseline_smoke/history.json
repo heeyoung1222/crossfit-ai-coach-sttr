@@ -1,0 +1,21 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "loss": 5.2041802406311035,
+      "exercise_acc": 0.6666666666666666,
+      "phase_acc": 0.4166666666666667,
+      "error_acc": 0.6666666666666666,
+      "error_macro_f1": 0.6666666666666666,
+      "batches": 3.0
+    },
+    "val": {
+      "loss": 3.424523115158081,
+      "exercise_acc": 1.0,
+      "phase_acc": 0.375,
+      "error_acc": 1.0,
+      "error_macro_f1": 1.0,
+      "batches": 2.0
+    }
+  }
+]

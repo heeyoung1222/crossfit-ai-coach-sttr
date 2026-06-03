@@ -1,0 +1,39 @@
+{
+  "epochs": 17,
+  "best_epoch_by_val_loss": 12,
+  "best_val_loss": 2.7629025464680925,
+  "final_epoch": 17,
+  "final_train_loss": 2.2854635597675768,
+  "final_val_loss": 2.84805890183952,
+  "final_exercise_train_acc": 0.805715876730483,
+  "final_exercise_val_acc": 0.7755443994423852,
+  "final_phase_train_acc": 0.9247904789172611,
+  "final_phase_val_acc": 0.8985203949350807,
+  "final_error_train_acc": 0.6027068062842826,
+  "final_error_val_acc": 0.5238693604991463,
+  "exercise_gap": 0.03017147728809777,
+  "phase_gap": 0.026270083982180337,
+  "error_gap": 0.0788374457851363,
+  "loss_gap": 0.5625953420719432,
+  "exercise_overfit_judgement": "과적합 징후 작음",
+  "phase_overfit_judgement": "과적합 징후 작음",
+  "error_overfit_judgement": "과적합 징후 작음",
+  "full_validation_report": {
+    "checkpoint": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt",
+    "device": "cuda",
+    "val_loss": 2.3065953233412335,
+    "num_val_windows": 7156,
+    "exercise": {
+      "accuracy": 0.7423141419787591,
+      "macro_f1": 0.7506993873473014
+    },
+    "phase": {
+      "accuracy": 0.9020402459474567,
+      "macro_f1": 0.9027952254540805
+    },
+    "error": {
+      "accuracy": 0.536193404136389,
+      "macro_f1": 0.48600499361729843
+    }
+  }
+}

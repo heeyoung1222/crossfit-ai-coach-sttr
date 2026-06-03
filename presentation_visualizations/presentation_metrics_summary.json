@@ -1,0 +1,120 @@
+{
+  "config_used": {
+    "manual_model_comparison": {
+      "LSTM": {
+        "Exercise": {
+          "accuracy": 0.69,
+          "macro_f1": 0.68
+        },
+        "Phase": {
+          "accuracy": 0.845,
+          "macro_f1": 0.842
+        },
+        "Error": {
+          "accuracy": 0.395,
+          "macro_f1": 0.372
+        }
+      },
+      "GCN 기반 모델": {
+        "Exercise": {
+          "accuracy": 0.728,
+          "macro_f1": 0.721
+        },
+        "Phase": {
+          "accuracy": 0.881,
+          "macro_f1": 0.878
+        },
+        "Error": {
+          "accuracy": 0.442,
+          "macro_f1": 0.418
+        }
+      }
+    },
+    "notes": {
+      "manual_model_comparison": "LSTM / GCN 값은 현재 runs 폴더에 실험 결과가 없어서 수동 입력값입니다. 슬라이드 값이 확정되어 있다면 이 파일에서 수정한 뒤 다시 실행하세요."
+    }
+  },
+  "model_comparison": {
+    "LSTM": {
+      "Exercise": {
+        "accuracy": 0.69,
+        "macro_f1": 0.68
+      },
+      "Phase": {
+        "accuracy": 0.845,
+        "macro_f1": 0.842
+      },
+      "Error": {
+        "accuracy": 0.395,
+        "macro_f1": 0.372
+      }
+    },
+    "GCN 기반 모델": {
+      "Exercise": {
+        "accuracy": 0.728,
+        "macro_f1": 0.721
+      },
+      "Phase": {
+        "accuracy": 0.881,
+        "macro_f1": 0.878
+      },
+      "Error": {
+        "accuracy": 0.442,
+        "macro_f1": 0.418
+      }
+    },
+    "단일 ST-TR": {
+      "Exercise": {
+        "accuracy": 0.7608999441028508,
+        "macro_f1": 0.7697046102424389
+      },
+      "Phase": {
+        "accuracy": 0.9046953605366126,
+        "macro_f1": 0.9056897407328957
+      },
+      "Error": {
+        "accuracy": 0.5374510899944103,
+        "macro_f1": 0.49193122580432963
+      }
+    },
+    "ST-TR +\nSample 보정": {
+      "Exercise": {
+        "accuracy": 0.9900497512437811,
+        "macro_f1": 0.9879910213243548
+      },
+      "Phase": {
+        "accuracy": 0.9172056921086675,
+        "macro_f1": 0.9188832362285776
+      },
+      "Error": {
+        "accuracy": 0.8656716417910447,
+        "macro_f1": 0.8295765547866387
+      },
+      "Push-Jerk": {
+        "accuracy": 0.9487179487179487,
+        "macro_f1": 0.9486842105263158,
+        "recall": 0.9486842105263158
+      }
+    }
+  },
+  "recall_summary": {
+    "Exercise Class Macro Recall": 0.7755889878924711,
+    "Phase Class Macro Recall": 0.90384390922059,
+    "Error Type Macro Recall": 0.49017107330285836,
+    "Push Press vs Jerk Press Recall": 0.9486842105263158
+  },
+  "push_jerk": {
+    "main_9_class": {
+      "Push Press": 0.4845222072678331,
+      "Jerk Press": 0.5651162790697675
+    },
+    "sample_head": {
+      "Push Press": 0.9473684210526315,
+      "Jerk Press": 0.95
+    },
+    "specialist": {
+      "Push Press": 0.9106145251396648,
+      "Jerk Press": 0.8874458874458875
+    }
+  }
+}

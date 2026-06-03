@@ -1,0 +1,24 @@
+device=cuda
+train_windows=58214 val_windows=7156
+classes=exercise:9, phase:3, error:21, error_group:8
+model=STTRGroupAuxMultiTaskModel hidden=160 layers=4 dropout=0.3
+regularization=weight_decay:0.0008, label_smoothing:0.04, ema:0.995, early_stopping_patience:8
+epoch=1 train_loss=4.4410 val_loss=3.6367 val_ex=0.652 val_phase=0.836 val_err_bin=0.657 val_err_group=0.424 val_error=0.371 val_error_f1=0.191 score=0.4714 lr=0.000140
+epoch=2 train_loss=3.5363 val_loss=3.2401 val_ex=0.686 val_phase=0.863 val_err_bin=0.706 val_err_group=0.510 val_error=0.448 val_error_f1=0.232 score=0.5222 lr=0.000140
+epoch=3 train_loss=3.2622 val_loss=3.0746 val_ex=0.702 val_phase=0.877 val_err_bin=0.719 val_err_group=0.524 val_error=0.485 val_error_f1=0.260 score=0.5458 lr=0.000140
+epoch=4 train_loss=3.1218 val_loss=2.9869 val_ex=0.719 val_phase=0.882 val_err_bin=0.724 val_err_group=0.541 val_error=0.505 val_error_f1=0.277 score=0.5603 lr=0.000140
+epoch=5 train_loss=3.0098 val_loss=2.9414 val_ex=0.723 val_phase=0.888 val_err_bin=0.726 val_err_group=0.561 val_error=0.510 val_error_f1=0.282 score=0.5650 lr=0.000140
+epoch=6 train_loss=2.9360 val_loss=2.8821 val_ex=0.732 val_phase=0.889 val_err_bin=0.727 val_err_group=0.563 val_error=0.521 val_error_f1=0.275 score=0.5669 lr=0.000140
+epoch=7 train_loss=2.8745 val_loss=2.8760 val_ex=0.734 val_phase=0.896 val_err_bin=0.737 val_err_group=0.573 val_error=0.530 val_error_f1=0.279 score=0.5729 lr=0.000140
+epoch=8 train_loss=2.8164 val_loss=2.8342 val_ex=0.738 val_phase=0.897 val_err_bin=0.741 val_err_group=0.576 val_error=0.535 val_error_f1=0.291 score=0.5793 lr=0.000140
+epoch=9 train_loss=2.7681 val_loss=2.8099 val_ex=0.741 val_phase=0.902 val_err_bin=0.739 val_err_group=0.583 val_error=0.537 val_error_f1=0.293 score=0.5802 lr=0.000140
+epoch=10 train_loss=2.7241 val_loss=2.7838 val_ex=0.747 val_phase=0.904 val_err_bin=0.736 val_err_group=0.584 val_error=0.538 val_error_f1=0.284 score=0.5775 lr=0.000140
+epoch=11 train_loss=2.6774 val_loss=2.7771 val_ex=0.749 val_phase=0.896 val_err_bin=0.743 val_err_group=0.592 val_error=0.540 val_error_f1=0.283 score=0.5778 lr=0.000140
+epoch=12 train_loss=2.6314 val_loss=2.7629 val_ex=0.759 val_phase=0.895 val_err_bin=0.743 val_err_group=0.592 val_error=0.533 val_error_f1=0.280 score=0.5748 lr=0.000140
+epoch=13 train_loss=2.5908 val_loss=2.7694 val_ex=0.760 val_phase=0.901 val_err_bin=0.741 val_err_group=0.594 val_error=0.528 val_error_f1=0.270 score=0.5688 lr=0.000070
+epoch=14 train_loss=2.4162 val_loss=2.8030 val_ex=0.766 val_phase=0.899 val_err_bin=0.743 val_err_group=0.595 val_error=0.533 val_error_f1=0.268 score=0.5640 lr=0.000070
+epoch=15 train_loss=2.3646 val_loss=2.8263 val_ex=0.768 val_phase=0.895 val_err_bin=0.745 val_err_group=0.599 val_error=0.534 val_error_f1=0.263 score=0.5608 lr=0.000070
+epoch=16 train_loss=2.3258 val_loss=2.8562 val_ex=0.771 val_phase=0.894 val_err_bin=0.744 val_err_group=0.600 val_error=0.526 val_error_f1=0.251 score=0.5530 lr=0.000070
+epoch=17 train_loss=2.2855 val_loss=2.8481 val_ex=0.776 val_phase=0.899 val_err_bin=0.747 val_err_group=0.604 val_error=0.524 val_error_f1=0.256 score=0.5532 lr=0.000035
+early_stopping=true stopped_epoch=17
+training_finished=true

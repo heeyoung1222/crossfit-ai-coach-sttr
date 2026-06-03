@@ -1,0 +1,94 @@
+{
+  "output_dir": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_sample_supervised",
+  "model_name": "STTRMultiTaskModel",
+  "training_style": "sample-supervised ST-TR",
+  "best_score": 0.939784007655118,
+  "best_record": {
+    "epoch": 28,
+    "train": {
+      "loss": 1.3613289950990382,
+      "sample_exercise_acc": 0.9929012345679012,
+      "sample_exercise_macro_f1": 0.9927794856657641,
+      "sample_error_acc": 0.9200617283950617,
+      "sample_error_macro_f1": 0.9198573348202255,
+      "window_exercise_acc": 0.7370537021752442,
+      "window_error_acc": 0.5371815011049282,
+      "phase_acc": 0.9239063872840065,
+      "phase_macro_f1": 0.9249336223216251,
+      "batches": 3240.0
+    },
+    "calibration": {
+      "loss": 1.4595443282057257,
+      "sample_exercise_acc": 0.9950980392156863,
+      "sample_exercise_macro_f1": 0.99482083709726,
+      "sample_error_acc": 0.9264705882352942,
+      "sample_error_macro_f1": 0.9245832460401997,
+      "window_exercise_acc": 0.7404418011894648,
+      "window_error_acc": 0.5276125743415463,
+      "phase_acc": 0.9039932030586236,
+      "phase_macro_f1": 0.9056564925299732,
+      "batches": 204.0
+    },
+    "holdout": {
+      "loss": 1.6034350003769149,
+      "sample_exercise_acc": 0.9900497512437811,
+      "sample_exercise_macro_f1": 0.9879910213243548,
+      "sample_error_acc": 0.8656716417910447,
+      "sample_error_macro_f1": 0.8295765547866387,
+      "window_exercise_acc": 0.7770590771884432,
+      "window_error_acc": 0.4890038809831824,
+      "phase_acc": 0.9172056921086675,
+      "phase_macro_f1": 0.9188832362285776,
+      "batches": 201.0
+    },
+    "score": 0.939784007655118,
+    "lr": 7e-05
+  },
+  "last_record": {
+    "epoch": 36,
+    "train": {
+      "loss": 1.2325233160713573,
+      "sample_exercise_acc": 0.9966049382716049,
+      "sample_exercise_macro_f1": 0.9966071374072977,
+      "sample_error_acc": 0.9435185185185185,
+      "sample_error_macro_f1": 0.9420996114427218,
+      "window_exercise_acc": 0.7595823455770716,
+      "window_error_acc": 0.565245185520603,
+      "phase_acc": 0.9342354100631276,
+      "phase_macro_f1": 0.9351905762448355,
+      "batches": 3240.0
+    },
+    "calibration": {
+      "loss": 1.565967731031717,
+      "sample_exercise_acc": 0.9901960784313726,
+      "sample_exercise_macro_f1": 0.9896135265700483,
+      "sample_error_acc": 0.9117647058823529,
+      "sample_error_macro_f1": 0.907530665723943,
+      "window_exercise_acc": 0.7366185216652507,
+      "window_error_acc": 0.5365335598980459,
+      "phase_acc": 0.9022939677145284,
+      "phase_macro_f1": 0.9039384330604134,
+      "batches": 204.0
+    },
+    "holdout": {
+      "loss": 1.7208150515508889,
+      "sample_exercise_acc": 0.9900497512437811,
+      "sample_exercise_macro_f1": 0.9879910213243548,
+      "sample_error_acc": 0.8557213930348259,
+      "sample_error_macro_f1": 0.832141531161654,
+      "window_exercise_acc": 0.7818025010780509,
+      "window_error_acc": 0.49547218628719275,
+      "phase_acc": 0.9154808106942648,
+      "phase_macro_f1": 0.9171504151925407,
+      "batches": 201.0
+    },
+    "score": 0.9199936461197554,
+    "lr": 1.75e-05
+  },
+  "overfitting_check": {
+    "exercise_gap_train_to_calibration": 0.0,
+    "error_gap_train_to_calibration": 0.0,
+    "judgement": "과적합 징후 작음"
+  },
+  "note": "Window-level Error Type 90% is structurally difficult; webcam coaching should report sample-level ST-TR metrics."
+}

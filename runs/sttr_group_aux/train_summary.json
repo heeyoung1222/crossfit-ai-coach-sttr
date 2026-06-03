@@ -1,0 +1,63 @@
+{
+  "output_dir": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux",
+  "best_score": 0.5802402481809837,
+  "best_record": {
+    "epoch": 9,
+    "train": {
+      "loss": 2.768138148498653,
+      "exercise_acc": 0.7249072745860066,
+      "phase_acc": 0.9029438202895119,
+      "error_binary_acc": 0.7174876534118204,
+      "error_group_acc": 0.5862702845203439,
+      "error_acc": 0.5429204624938576,
+      "error_macro_f1": 0.37353158946487247,
+      "batches": 4852.0
+    },
+    "val": {
+      "loss": 2.8099435191457993,
+      "exercise_acc": 0.7414852147001517,
+      "phase_acc": 0.9021496526160632,
+      "error_binary_acc": 0.7389726528720041,
+      "error_group_acc": 0.5833333438040823,
+      "error_acc": 0.5367113476871845,
+      "error_macro_f1": 0.29344513368068453,
+      "batches": 597.0
+    },
+    "score": 0.5802402481809837,
+    "lr": 0.00014
+  },
+  "last_record": {
+    "epoch": 17,
+    "train": {
+      "loss": 2.2854635597675768,
+      "exercise_acc": 0.805715876730483,
+      "phase_acc": 0.9247904789172611,
+      "error_binary_acc": 0.7645472854633815,
+      "error_group_acc": 0.6466062293685082,
+      "error_acc": 0.6027068062842826,
+      "error_macro_f1": 0.4430826113373646,
+      "batches": 4852.0
+    },
+    "val": {
+      "loss": 2.84805890183952,
+      "exercise_acc": 0.7755443994423852,
+      "phase_acc": 0.8985203949350807,
+      "error_binary_acc": 0.7472082770724392,
+      "error_group_acc": 0.6041317829359916,
+      "error_acc": 0.5238693604991463,
+      "error_macro_f1": 0.25557261522152863,
+      "batches": 597.0
+    },
+    "score": 0.5532315050841088,
+    "lr": 3.5e-05
+  },
+  "improvements": [
+    "stable trainer-grade encoder",
+    "auxiliary error group head",
+    "normal/error binary head",
+    "focal loss",
+    "EMA",
+    "gap-penalized validation score",
+    "early stopping"
+  ]
+}

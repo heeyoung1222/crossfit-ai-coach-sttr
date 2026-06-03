@@ -1,0 +1,16 @@
+name: crossfit-ai-coach
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - pillow
+  - pip:
+      - torch
+      - opencv-python
+      - mediapipe

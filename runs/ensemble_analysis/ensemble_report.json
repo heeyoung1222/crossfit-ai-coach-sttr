@@ -1,0 +1,265 @@
+{
+  "device": "cuda",
+  "model_kinds": {
+    "sttr_trainer_grade": "hierarchical",
+    "sttr_group_aux": "group_aux"
+  },
+  "config": {
+    "output_dir": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/ensemble_analysis",
+    "checkpoints": [
+      "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    ],
+    "run_names": [
+      "sttr_trainer_grade",
+      "sttr_group_aux"
+    ],
+    "trainer_grade_weights": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "batch_size": 32,
+    "num_workers": 2,
+    "window_size": 64,
+    "stride": 16
+  },
+  "best": {
+    "exercise": {
+      "accuracy": 0.7615986584684181,
+      "macro_f1": 0.7699339925271593
+    },
+    "phase": {
+      "accuracy": 0.9060927892677474,
+      "macro_f1": 0.9069030559149351
+    },
+    "error": {
+      "accuracy": 0.5568753493571827,
+      "macro_f1": 0.5124318035815926
+    },
+    "selection_score": 0.6149643368602502,
+    "trainer_grade_weight": 0.5,
+    "group_aux_weight": 0.5,
+    "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+    "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+  },
+  "all_results": [
+    {
+      "exercise": {
+        "accuracy": 0.7615986584684181,
+        "macro_f1": 0.7699339925271593
+      },
+      "phase": {
+        "accuracy": 0.9060927892677474,
+        "macro_f1": 0.9069030559149351
+      },
+      "error": {
+        "accuracy": 0.5568753493571827,
+        "macro_f1": 0.5124318035815926
+      },
+      "selection_score": 0.6149643368602502,
+      "trainer_grade_weight": 0.5,
+      "group_aux_weight": 0.5,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.7608999441028508,
+        "macro_f1": 0.7688260619049399
+      },
+      "phase": {
+        "accuracy": 0.905673560648407,
+        "macro_f1": 0.9064550416995987
+      },
+      "error": {
+        "accuracy": 0.5570150922302962,
+        "macro_f1": 0.5103009598438978
+      },
+      "selection_score": 0.6139722564920589,
+      "trainer_grade_weight": 0.4,
+      "group_aux_weight": 0.6,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.7632755729457797,
+        "macro_f1": 0.7713979426836363
+      },
+      "phase": {
+        "accuracy": 0.9062325321408609,
+        "macro_f1": 0.9071113716614736
+      },
+      "error": {
+        "accuracy": 0.5535215204024595,
+        "macro_f1": 0.5075467019447588
+      },
+      "selection_score": 0.6123535047018834,
+      "trainer_grade_weight": 0.6,
+      "group_aux_weight": 0.4,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.7592230296254892,
+        "macro_f1": 0.7675624724506882
+      },
+      "phase": {
+        "accuracy": 0.9053940749021799,
+        "macro_f1": 0.9061528408096929
+      },
+      "error": {
+        "accuracy": 0.553661263275573,
+        "macro_f1": 0.5084253578537263
+      },
+      "selection_score": 0.6118525355394783,
+      "trainer_grade_weight": 0.3,
+      "group_aux_weight": 0.7,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.7641140301844606,
+        "macro_f1": 0.7727339605487383
+      },
+      "phase": {
+        "accuracy": 0.9067915036333147,
+        "macro_f1": 0.9076643247891528
+      },
+      "error": {
+        "accuracy": 0.5505869200670765,
+        "macro_f1": 0.503791393136836
+      },
+      "selection_score": 0.6101945896750809,
+      "trainer_grade_weight": 0.7,
+      "group_aux_weight": 0.3,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.7548910005589715,
+        "macro_f1": 0.7628840995930877
+      },
+      "phase": {
+        "accuracy": 0.9048351034097261,
+        "macro_f1": 0.9056050665923409
+      },
+      "error": {
+        "accuracy": 0.5501676914477361,
+        "macro_f1": 0.5028230630968464
+      },
+      "selection_score": 0.6076412431258263,
+      "trainer_grade_weight": 0.2,
+      "group_aux_weight": 0.8,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.7643935159306875,
+        "macro_f1": 0.7730629885270122
+      },
+      "phase": {
+        "accuracy": 0.9079094466182225,
+        "macro_f1": 0.9087931461581961
+      },
+      "error": {
+        "accuracy": 0.5459754052543321,
+        "macro_f1": 0.49752864121500145
+      },
+      "selection_score": 0.6064737259102599,
+      "trainer_grade_weight": 0.8,
+      "group_aux_weight": 0.2,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.7635550586920067,
+        "macro_f1": 0.7722852431173632
+      },
+      "phase": {
+        "accuracy": 0.9060927892677474,
+        "macro_f1": 0.9070945782926878
+      },
+      "error": {
+        "accuracy": 0.5413638904415875,
+        "macro_f1": 0.49588204142543624
+      },
+      "selection_score": 0.6040822743678269,
+      "trainer_grade_weight": 0.9,
+      "group_aux_weight": 0.1,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.7608999441028508,
+        "macro_f1": 0.7697046102424389
+      },
+      "phase": {
+        "accuracy": 0.9046953605366126,
+        "macro_f1": 0.9056897407328957
+      },
+      "error": {
+        "accuracy": 0.5374510899944103,
+        "macro_f1": 0.49193122580432963
+      },
+      "selection_score": 0.6006573421942863,
+      "trainer_grade_weight": 1.0,
+      "group_aux_weight": 0.0,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.75,
+        "macro_f1": 0.7580838723742763
+      },
+      "phase": {
+        "accuracy": 0.9035774175517048,
+        "macro_f1": 0.9043624060954651
+      },
+      "error": {
+        "accuracy": 0.5423420905533818,
+        "macro_f1": 0.4936403273929087
+      },
+      "selection_score": 0.6005164998783485,
+      "trainer_grade_weight": 0.1,
+      "group_aux_weight": 0.9,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    },
+    {
+      "exercise": {
+        "accuracy": 0.7423141419787591,
+        "macro_f1": 0.7506993873473014
+      },
+      "phase": {
+        "accuracy": 0.9020402459474567,
+        "macro_f1": 0.9027952254540805
+      },
+      "error": {
+        "accuracy": 0.536193404136389,
+        "macro_f1": 0.48600499361729843
+      },
+      "selection_score": 0.5939268716783337,
+      "trainer_grade_weight": 0.0,
+      "group_aux_weight": 1.0,
+      "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    }
+  ]
+}

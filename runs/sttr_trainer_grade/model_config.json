@@ -1,0 +1,13 @@
+{
+  "num_joints": 26,
+  "coord_dim": 3,
+  "angle_dim": 10,
+  "hidden_dim": 160,
+  "num_layers": 4,
+  "num_heads": 4,
+  "dropout": 0.3,
+  "max_frames": 64,
+  "num_exercise_classes": 9,
+  "num_phase_classes": 3,
+  "num_error_classes": 21
+}

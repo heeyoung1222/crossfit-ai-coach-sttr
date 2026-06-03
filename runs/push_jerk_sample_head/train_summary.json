@@ -1,0 +1,169 @@
+{
+  "output_dir": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/push_jerk_sample_head",
+  "base_model_kind": "sttr",
+  "base_checkpoint": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr/best_model.pt",
+  "classes": [
+    "푸쉬프레스",
+    "저크프레스"
+  ],
+  "best_score": 0.8624124550965251,
+  "best_record": {
+    "epoch": 6,
+    "train": {
+      "loss": 0.14643433690071106,
+      "accuracy": 0.9972337482710927,
+      "macro_f1": 0.9972337429791401,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "푸쉬프레스",
+          "correct": 361,
+          "total": 361,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 1,
+          "exercise": "저크프레스",
+          "correct": 360,
+          "total": 362,
+          "accuracy": 0.994475138121547
+        }
+      ]
+    },
+    "calibration": {
+      "loss": 0.3436262607574463,
+      "accuracy": 0.9230769230769231,
+      "macro_f1": 0.9228740936058009,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "푸쉬프레스",
+          "correct": 17,
+          "total": 19,
+          "accuracy": 0.8947368421052632
+        },
+        {
+          "class_index": 1,
+          "exercise": "저크프레스",
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        }
+      ]
+    },
+    "holdout": {
+      "loss": 0.24018967151641846,
+      "accuracy": 0.9487179487179487,
+      "macro_f1": 0.9486842105263158,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "푸쉬프레스",
+          "correct": 18,
+          "total": 19,
+          "accuracy": 0.9473684210526315
+        },
+        {
+          "class_index": 1,
+          "exercise": "저크프레스",
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        }
+      ]
+    },
+    "score": 0.8624124550965251,
+    "lr": 0.0007
+  },
+  "last_record": {
+    "epoch": 26,
+    "train": {
+      "loss": 0.137269526720047,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "푸쉬프레스",
+          "correct": 361,
+          "total": 361,
+          "accuracy": 1.0
+        },
+        {
+          "class_index": 1,
+          "exercise": "저크프레스",
+          "correct": 362,
+          "total": 362,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "calibration": {
+      "loss": 0.38356080651283264,
+      "accuracy": 0.9230769230769231,
+      "macro_f1": 0.9228740936058009,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "푸쉬프레스",
+          "correct": 17,
+          "total": 19,
+          "accuracy": 0.8947368421052632
+        },
+        {
+          "class_index": 1,
+          "exercise": "저크프레스",
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        }
+      ]
+    },
+    "holdout": {
+      "loss": 0.28929123282432556,
+      "accuracy": 0.9230769230769231,
+      "macro_f1": 0.9228740936058009,
+      "per_class": [
+        {
+          "class_index": 0,
+          "exercise": "푸쉬프레스",
+          "correct": 17,
+          "total": 19,
+          "accuracy": 0.8947368421052632
+        },
+        {
+          "class_index": 1,
+          "exercise": "저크프레스",
+          "correct": 19,
+          "total": 20,
+          "accuracy": 0.95
+        }
+      ]
+    },
+    "score": 0.8597871891838517,
+    "lr": 0.000175
+  },
+  "overfitting_check": {
+    "train_macro_f1": 0.9972337429791401,
+    "calibration_macro_f1": 0.9228740936058009,
+    "holdout_macro_f1": 0.9486842105263158,
+    "train_min_class_accuracy": 0.994475138121547,
+    "calibration_min_class_accuracy": 0.8947368421052632,
+    "holdout_min_class_accuracy": 0.9473684210526315,
+    "macro_f1_gap_train_to_calibration": 0.07435964937333928,
+    "min_class_gap_train_to_calibration": 0.09973829601628381,
+    "judgement": "과적합 징후 작음"
+  },
+  "split": {
+    "train_samples": 723,
+    "calibration_samples": 39,
+    "holdout_samples": 39,
+    "holdout_ratio": 0.5,
+    "stratified_by": "push_jerk_class"
+  },
+  "interpretation": {
+    "goal": "푸쉬프레스와 저크프레스만 sample/history-level에서 재판정",
+    "overfitting_control": "calibration으로 early stopping, holdout은 모델 선택에 사용하지 않음",
+    "caution": "Validation의 푸쉬/저크 sample 수가 작아 holdout 수치 변동 가능성이 있음"
+  }
+}

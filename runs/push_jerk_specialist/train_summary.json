@@ -1,0 +1,84 @@
+{
+  "output_dir": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/push_jerk_specialist",
+  "classes": [
+    "푸쉬프레스",
+    "저크프레스"
+  ],
+  "feature_version": "push_jerk_specialist_v1",
+  "best_score": 0.8774840872318598,
+  "best_record": {
+    "epoch": 26,
+    "train": {
+      "accuracy": 0.9618300653594771,
+      "macro_f1": 0.9614058885581469,
+      "loss": 0.18600711226463318,
+      "confusion_matrix": [
+        [
+          1639,
+          69
+        ],
+        [
+          77,
+          2040
+        ]
+      ]
+    },
+    "val": {
+      "accuracy": 0.8975609756097561,
+      "macro_f1": 0.8964746056175452,
+      "loss": 0.3844175636768341,
+      "confusion_matrix": [
+        [
+          163,
+          16
+        ],
+        [
+          26,
+          205
+        ]
+      ]
+    },
+    "score": 0.8774840872318598,
+    "lr": 0.000175
+  },
+  "last_record": {
+    "epoch": 46,
+    "train": {
+      "accuracy": 0.9715032679738562,
+      "macro_f1": 0.9711817782990722,
+      "loss": 0.16934522986412048,
+      "confusion_matrix": [
+        [
+          1656,
+          52
+        ],
+        [
+          57,
+          2060
+        ]
+      ]
+    },
+    "val": {
+      "accuracy": 0.8780487804878049,
+      "macro_f1": 0.876354073680909,
+      "loss": 0.4038872718811035,
+      "confusion_matrix": [
+        [
+          156,
+          23
+        ],
+        [
+          27,
+          204
+        ]
+      ]
+    },
+    "score": 0.8486683803585633,
+    "lr": 4.375e-05
+  },
+  "interpretation": {
+    "target": "푸쉬프레스와 저크프레스만 구분하는 이진 보조 모델",
+    "why": "두 동작의 팔 동작은 유사하므로 손목 오버헤드 시점 전후의 무릎/고관절 재굽힘 패턴을 별도로 학습함",
+    "webcam": "runs/push_jerk_specialist/best_model.pt가 있으면 프레스 전용 3-class 모델 뒤에서 푸쉬/저크만 한 번 더 보정함"
+  }
+}

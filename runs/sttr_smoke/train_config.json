@@ -1,0 +1,19 @@
+{
+  "epochs": 1,
+  "batch_size": 4,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "hidden_dim": 64,
+  "layers": 1,
+  "heads": 4,
+  "dropout": 0.1,
+  "window_size": 64,
+  "stride": 16,
+  "num_workers": 0,
+  "train_max_samples": 12,
+  "val_max_samples": 6,
+  "max_train_batches": 2,
+  "max_val_batches": 2,
+  "output_dir": "C:\\Users\\jungheeyoung\\Desktop\\2026_딥러닝_프로젝트\\runs\\sttr_smoke",
+  "smoke": true
+}

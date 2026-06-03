@@ -1,0 +1,35 @@
+{
+  "group_to_idx": {
+    "normal": 0,
+    "trunk_hip": 1,
+    "foot": 2,
+    "shoulder": 3,
+    "overhead_arm": 4,
+    "elbow_shoulder": 5,
+    "arm_motion": 6,
+    "pull": 7
+  },
+  "error_to_group": {
+    "정상": "normal",
+    "가슴기울임오류": "trunk_hip",
+    "가슴및고관절오류": "trunk_hip",
+    "고관절및무릎신전부재오류": "trunk_hip",
+    "고관절신장오류": "trunk_hip",
+    "고관절신전부재오류": "trunk_hip",
+    "고관절쏠림오류": "trunk_hip",
+    "고관절오류": "trunk_hip",
+    "고관절이동오류": "trunk_hip",
+    "발뒤꿈치오류": "foot",
+    "어깨오류": "shoulder",
+    "엉덩이하방오류": "trunk_hip",
+    "오버헤드팔중심오류": "overhead_arm",
+    "팔꿈치및어깨비활성화오류": "elbow_shoulder",
+    "팔꿈치비활성화오류": "elbow_shoulder",
+    "팔꿈치오류": "elbow_shoulder",
+    "팔꿈치하방오류": "elbow_shoulder",
+    "팔동작오류": "arm_motion",
+    "팔움직임오류": "arm_motion",
+    "팔자세오류": "arm_motion",
+    "풀동작오류": "pull"
+  }
+}

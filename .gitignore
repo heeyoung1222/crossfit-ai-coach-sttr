@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Large local archives / exports
+*.zip
+*.tar.gz
+
+# Local media that exceeds GitHub file-size limits or is not needed in repo
+딥러닝 프로젝트 영상 .mp4
+
+# Python / notebook temp
+.ipynb_checkpoints/
+
+# Keep analysis artifacts, but exclude heavy model checkpoints
+runs/**/best_model.pt
+runs/**/last_model.pt
+
+# Local environment files
+.env
+.venv/
+venv/

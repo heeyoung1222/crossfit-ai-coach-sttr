@@ -1,0 +1,18 @@
+{
+  "checkpoint": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+  "device": "cuda",
+  "val_loss": 2.253945500722953,
+  "num_val_windows": 7156,
+  "exercise": {
+    "accuracy": 0.7608999441028508,
+    "macro_f1": 0.7697046102424389
+  },
+  "phase": {
+    "accuracy": 0.9046953605366126,
+    "macro_f1": 0.9056897407328957
+  },
+  "error": {
+    "accuracy": 0.5374510899944103,
+    "macro_f1": 0.49193122580432963
+  }
+}

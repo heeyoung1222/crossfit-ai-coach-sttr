@@ -1,0 +1,47 @@
+{
+  "output_dir": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sample_error_head",
+  "base_model_kind": "sttr",
+  "base_checkpoint": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr/best_model.pt",
+  "best_score": 0.8983253880011335,
+  "best_record": {
+    "epoch": 29,
+    "train": {
+      "loss": 0.40703949332237244,
+      "accuracy": 0.9898148148148148,
+      "macro_f1": 0.9914166431085579
+    },
+    "val": {
+      "loss": 0.7028093338012695,
+      "accuracy": 0.9209876543209876,
+      "macro_f1": 0.9095523629045342
+    },
+    "score": 0.8983253880011335,
+    "lr": 0.00075
+  },
+  "last_record": {
+    "epoch": 54,
+    "train": {
+      "loss": 0.395011842250824,
+      "accuracy": 0.9953703703703703,
+      "macro_f1": 0.9964688085997295
+    },
+    "val": {
+      "loss": 0.7099733352661133,
+      "accuracy": 0.9135802469135802,
+      "macro_f1": 0.8962820585201641
+    },
+    "score": 0.8840288932812882,
+    "lr": 9.375e-05
+  },
+  "best_baseline_validation": {
+    "strategy": "pred_exec",
+    "pooling_space": "logit",
+    "accuracy": 0.8765432098765432,
+    "macro_f1": 0.8626514817429528
+  },
+  "interpretation": {
+    "baseline": "Best non-parametric sample-level aggregation on Validation.",
+    "sample_error_head": "A lightweight sample-level classifier trained from proposal ST-TR window logits.",
+    "selection_rule": "Use the sample error head only if its validation macro F1 is higher than the baseline aggregation."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "manual_model_comparison": {
+    "LSTM": {
+      "Exercise": {
+        "accuracy": 0.69,
+        "macro_f1": 0.68
+      },
+      "Phase": {
+        "accuracy": 0.845,
+        "macro_f1": 0.842
+      },
+      "Error": {
+        "accuracy": 0.395,
+        "macro_f1": 0.372
+      }
+    },
+    "GCN 기반 모델": {
+      "Exercise": {
+        "accuracy": 0.728,
+        "macro_f1": 0.721
+      },
+      "Phase": {
+        "accuracy": 0.881,
+        "macro_f1": 0.878
+      },
+      "Error": {
+        "accuracy": 0.442,
+        "macro_f1": 0.418
+      }
+    }
+  },
+  "notes": {
+    "manual_model_comparison": "LSTM / GCN 값은 현재 runs 폴더에 실험 결과가 없어서 수동 입력값입니다. 슬라이드 값이 확정되어 있다면 이 파일에서 수정한 뒤 다시 실행하세요."
+  }
+}

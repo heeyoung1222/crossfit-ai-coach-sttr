@@ -1,0 +1,151 @@
+{
+  "manifest": "C:\\Users\\jungheeyoung\\Desktop\\2026_딥러닝_프로젝트\\preprocessing\\dataset_manifest.csv",
+  "classes": [
+    "푸쉬프레스",
+    "저크프레스"
+  ],
+  "split_counts": {
+    "Training": {
+      "저크프레스": 362,
+      "푸쉬프레스": 361
+    },
+    "Validation": {
+      "저크프레스": 40,
+      "푸쉬프레스": 38
+    }
+  },
+  "exact_overlap": {
+    "sample_id": {
+      "count": 0,
+      "preview": []
+    },
+    "csv_path": {
+      "count": 0,
+      "preview": []
+    },
+    "annotation_path": {
+      "count": 0,
+      "preview": []
+    },
+    "logical_key": {
+      "count": 0,
+      "preview": []
+    }
+  },
+  "actor_overlap": {
+    "actor_id": {
+      "count": 39,
+      "preview": [
+        "CA01",
+        "CA02",
+        "CA03",
+        "CA04",
+        "CA06",
+        "CA07",
+        "CA08",
+        "CA09",
+        "CA10",
+        "CB02",
+        "CB03",
+        "CB04",
+        "CB05",
+        "CB06",
+        "CB07",
+        "CB08",
+        "CB09",
+        "CB10",
+        "CB11",
+        "CB12",
+        "CB14",
+        "CB15",
+        "CB16",
+        "CB17",
+        "CB18",
+        "CB19",
+        "CB20",
+        "CB22",
+        "CB23",
+        "CB24",
+        "CB26",
+        "CI01",
+        "CI03",
+        "CI04",
+        "CI05",
+        "CI06",
+        "CI07",
+        "CI08",
+        "CI09"
+      ]
+    },
+    "actor_motion_key": {
+      "count": 58,
+      "preview": [
+        "CA01|저크프레스",
+        "CA02|저크프레스",
+        "CA02|푸쉬프레스",
+        "CA03|저크프레스",
+        "CA04|저크프레스",
+        "CA04|푸쉬프레스",
+        "CA06|푸쉬프레스",
+        "CA07|저크프레스",
+        "CA08|저크프레스",
+        "CA08|푸쉬프레스",
+        "CA09|저크프레스",
+        "CA09|푸쉬프레스",
+        "CA10|저크프레스",
+        "CA10|푸쉬프레스",
+        "CB02|저크프레스",
+        "CB03|저크프레스",
+        "CB03|푸쉬프레스",
+        "CB04|푸쉬프레스",
+        "CB05|저크프레스",
+        "CB06|저크프레스",
+        "CB07|저크프레스",
+        "CB07|푸쉬프레스",
+        "CB08|저크프레스",
+        "CB08|푸쉬프레스",
+        "CB09|저크프레스",
+        "CB09|푸쉬프레스",
+        "CB10|저크프레스",
+        "CB10|푸쉬프레스",
+        "CB11|푸쉬프레스",
+        "CB12|푸쉬프레스",
+        "CB14|저크프레스",
+        "CB14|푸쉬프레스",
+        "CB15|푸쉬프레스",
+        "CB16|푸쉬프레스",
+        "CB17|저크프레스",
+        "CB17|푸쉬프레스",
+        "CB18|저크프레스",
+        "CB19|푸쉬프레스",
+        "CB20|저크프레스",
+        "CB20|푸쉬프레스",
+        "CB22|저크프레스",
+        "CB22|푸쉬프레스",
+        "CB23|푸쉬프레스",
+        "CB24|저크프레스",
+        "CB24|푸쉬프레스",
+        "CB26|푸쉬프레스",
+        "CI01|저크프레스",
+        "CI01|푸쉬프레스",
+        "CI03|푸쉬프레스",
+        "CI04|저크프레스",
+        "CI04|푸쉬프레스",
+        "CI05|저크프레스",
+        "CI05|푸쉬프레스",
+        "CI06|저크프레스",
+        "CI07|저크프레스",
+        "CI08|저크프레스",
+        "CI09|저크프레스",
+        "CI09|푸쉬프레스"
+      ]
+    }
+  },
+  "judgement": "직접 샘플 누수 없음, actor-level overlap 존재",
+  "notes": [
+    "Training/Validation split is inherited from AI Hub folders.",
+    "train_push_jerk_sample_head_from_code.py further splits official Validation into calibration and holdout.",
+    "Calibration is used for early stopping; holdout is not used for model selection.",
+    "Actor overlap is not direct file leakage, but it can make validation easier than a fully actor-disjoint test."
+  ]
+}

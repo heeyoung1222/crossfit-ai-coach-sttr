@@ -1,0 +1,169 @@
+{
+  "device": "cuda",
+  "model_kinds": {
+    "sttr_trainer_grade": "hierarchical",
+    "sttr_group_aux": "group_aux"
+  },
+  "config": {
+    "output_dir": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/calibrated_ensemble_analysis",
+    "checkpoints": [
+      "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+      "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt"
+    ],
+    "run_names": [
+      "sttr_trainer_grade",
+      "sttr_group_aux"
+    ],
+    "weights": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "error_bias_alphas": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ],
+    "batch_size": 32,
+    "num_workers": 2,
+    "window_size": 64,
+    "stride": 16
+  },
+  "best": {
+    "exercise": {
+      "accuracy": 0.7643935159306875,
+      "macro_f1": 0.7724634715769115
+    },
+    "phase": {
+      "accuracy": 0.9079094466182225,
+      "macro_f1": 0.9087931461581961
+    },
+    "error": {
+      "accuracy": 0.5579932923420906,
+      "macro_f1": 0.5119987697221033
+    },
+    "selection_score": 0.6158671434394283,
+    "checkpoint_1": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_trainer_grade/best_model.pt",
+    "checkpoint_2": "/home/aibig25/jung_hy/2026_deeplearning_project/runs/sttr_group_aux/best_model.pt",
+    "task_weights": {
+      "exercise": 0.65,
+      "phase": 0.8,
+      "error": 0.45
+    },
+    "complement_weights": {
+      "exercise": 0.35,
+      "phase": 0.19999999999999996,
+      "error": 0.55
+    },
+    "error_bias_alpha": 0.0,
+    "error_bias": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "search_details": {
+    "exercise": {
+      "weight": 0.65,
+      "score": 0.7643935159306875,
+      "metrics": {
+        "accuracy": 0.7643935159306875,
+        "macro_f1": 0.7724634715769115
+      }
+    },
+    "phase": {
+      "weight": 0.8,
+      "score": 0.9079094466182225,
+      "metrics": {
+        "accuracy": 0.9079094466182225,
+        "macro_f1": 0.9087931461581961
+      }
+    },
+    "error_weight": {
+      "weight": 0.45,
+      "score": 0.5326963049010977,
+      "metrics": {
+        "accuracy": 0.5579932923420906,
+        "macro_f1": 0.5119987697221033
+      }
+    },
+    "error_calibration": {
+      "alpha": 0.0,
+      "score": 0.5326963049010977,
+      "metrics": {
+        "accuracy": 0.5579932923420906,
+        "macro_f1": 0.5119987697221033
+      }
+    }
+  },
+  "calibration_subset_report": {
+    "exercise": {
+      "accuracy": 0.7649524874231414,
+      "macro_f1": 0.772996157848759
+    },
+    "phase": {
+      "accuracy": 0.9097261039686976,
+      "macro_f1": 0.9105886653486551
+    },
+    "error": {
+      "accuracy": 0.5648406931246507,
+      "macro_f1": 0.5133314612069256
+    },
+    "selection_score": 0.6187479003016635
+  },
+  "holdout_subset_report": {
+    "exercise": {
+      "accuracy": 0.7638345444382336,
+      "macro_f1": 0.771934300720597
+    },
+    "phase": {
+      "accuracy": 0.9060927892677474,
+      "macro_f1": 0.9069984359503159
+    },
+    "error": {
+      "accuracy": 0.5511458915595304,
+      "macro_f1": 0.5106301110988166
+    },
+    "selection_score": 0.6129719997218073
+  }
+}
